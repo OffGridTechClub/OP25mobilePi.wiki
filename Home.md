@@ -22,5 +22,6 @@ MENU SYSTEM:
 - Mute
 
 REMOTE ACCESS CONTROL:
-Host AP access point WiFi Hotspot allows users to connect to the Raspberry Pi and view the full sized web UI provided by OP25 to view spectrum details, channel info, make changes, etc.
-Bridged wlan0 to eth0 allow the outside WiFi connected user to directly access the OP25 web UI via port 8080 that is hosted on the eth0 subnet
+- Host AP access point WiFi Hotspot allows users to connect to the Raspberry Pi and view the full sized web UI provided by OP25 to view spectrum details, channel info, make changes, etc.
+
+- Bridged wlan0 to eth0 allow the outside WiFi connected user to directly access the OP25 web UI via port 8080 that is hosted on the eth0 subnet
